@@ -1,0 +1,29 @@
+# build + experiment artifacts
+mlruns/
+models/
+*.pkl
+*.log
+
+# virtual envs
+.venv/
+venv/
+
+# secrets
+.env
+
+# python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# editor / OS cruft
+.vscode/
+.DS_Store
+Thumbs.db
+
+# optional: packaging/output
+dist/
+build/
+
